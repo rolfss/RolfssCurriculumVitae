@@ -87,12 +87,12 @@ Software development, Python, Java, PostgreSQL, algorithms and data structures. 
 ### University of Oslo — Master's Degree in European Culture, specialization in History of Ideas
 **August 2016–December 2018**
 Advanced analysis, source criticism, academic writing and independent research. Master's thesis on Teresa of Ávila's use of Augustine. Exchange studies in Spanish at Universidad de Alcalá, Madrid (August 2017–January 2018).
-[Read master's thesis](https://github.com/rolfss/Master-Thesis---Mystical-Experience-and-Reform-in-the-Spanish-Golden-Age---Teresa-of-Avila).
+[Read master's thesis](https://github.com/rolfss/Bachelors-and-Masters-Theses-Intellectual-History-and-Christian-Spirituality/blob/main/Masters-Thesis.pdf).
 
 ### University of Oslo — Bachelor's Degree in History of Ideas
 **August 2014–June 2016**
 Bachelor's thesis on Julian of Norwich; grade **A**.
-[Read bachelor's thesis](https://github.com/rolfss/Bachelor-thesis-on-Julian-of-Norwich-Norwegian-).
+[Read bachelor's thesis](https://github.com/rolfss/Bachelors-and-Masters-Theses-Intellectual-History-and-Christian-Spirituality/blob/main/Bachelors-Thesis.pdf).
 
 **Additional education:** One-year psychology studies, University of Oslo (August 2012–May 2013); health and fitness training, University of Agder (January–May 2012); one semester of literary studies, University of Oslo (August–December 2011); general academic upper-secondary qualification, Dahlske School (August 2007–June 2010).
 
